@@ -1,0 +1,9 @@
+# Flat panel, axial tension (Section 8.3)
+problem: curvature
+configuration: axial
+thickness: 1.0
+angle_degrees: 45
+tab_width: 3.0
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true

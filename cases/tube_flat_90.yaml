@@ -1,0 +1,7 @@
+# Flat counterpart of the tube, fibres at 90 degrees to the axis (Section 8.4)
+problem: pressure
+thickness: 1.0
+angle_degrees: 90
+inexact_newton: true
+growth_extrapolation: plain
+regrow_steps: true

@@ -1,0 +1,9 @@
+# Bending of a notched ply of 2 mm, crack fields uniform through the thickness (Section 8.2)
+problem: bending
+thickness: 2.0
+uniform_damage_through_thickness: true
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true
+split_thickness_integrals: true
+save_failed_states: true

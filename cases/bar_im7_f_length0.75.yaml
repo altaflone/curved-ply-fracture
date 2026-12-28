@@ -1,0 +1,6 @@
+# Bar, IM7/8552, fibre rupture, length reduced to 0.75 (Section 6.2)
+problem: bar
+material: IM7/8552
+mechanism: f
+length_scale: 0.8175
+elements_per_length: 20

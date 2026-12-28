@@ -1,0 +1,6 @@
+# Bar, HTA/6376, opening, length reduced to 0.75 (Section 6.2)
+problem: bar
+material: HTA/6376
+mechanism: n
+length_scale: 0.1575
+elements_per_length: 20

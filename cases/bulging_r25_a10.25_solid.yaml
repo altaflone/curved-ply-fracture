@@ -1,0 +1,9 @@
+# Three-dimensional model of the elastic tube, radius 25 mm, half crack length 10.25 mm (Section 6.3)
+problem: tube_3d
+radius: 25
+crack_length: 10.25
+half_length: 100.0
+thickness: 1.0
+E: 70000.0
+nu: 0.3
+hoop_stress: 1.0

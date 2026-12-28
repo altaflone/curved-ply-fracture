@@ -1,0 +1,2 @@
+number,load,increment,next_increment,alternations,newton_iterations,damage_iterations,potential,support_reaction,pressure,elastic_energy
+1,0.01,0.01,0.01,1,5,0,-0.027353000693827033,-8.854570722471866e-15,0.01,0.02735265288110168

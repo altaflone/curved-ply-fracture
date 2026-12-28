@@ -1,0 +1,10 @@
+# Panel with a radius of 100 mm, axial tension, metric of the mid-surface (Section 8.3)
+problem: curvature
+configuration: axial
+thickness: 1.0
+angle_degrees: 45
+radius: 100
+shifter: false
+inexact_newton: true
+growth_extrapolation: plain
+regrow_steps: true

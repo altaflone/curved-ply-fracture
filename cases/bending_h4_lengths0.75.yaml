@@ -1,0 +1,9 @@
+# Bending of a notched ply of 4 mm, shorter regularisation lengths (Section 8.2)
+problem: bending
+thickness: 4.0
+lengths: [0.8175, 0.2025, 0.135]
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true
+split_thickness_integrals: true
+band_scales: {matrix: 2, fibre: 1}

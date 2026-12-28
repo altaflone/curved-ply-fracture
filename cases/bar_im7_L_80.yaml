@@ -1,0 +1,7 @@
+# Bar, IM7/8552, in-plane sliding, 80 elements per length (Section 6.2)
+problem: bar
+material: IM7/8552
+mechanism: L
+length_scale: 0.18
+elements_per_length: 80
+shifted_hessian: true

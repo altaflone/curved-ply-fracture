@@ -1,0 +1,30 @@
+# Versions of the environment used for the fracture runs of the paper (Linux, x86_64).
+name: plyshell
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.13
+  - fenics-dolfinx=0.10.0
+  - fenics-basix=0.10.0
+  - fenics-ffcx=0.10.1
+  - fenics-ufl=2025.2.1
+  - petsc=3.25.6=real_*
+  - petsc4py=3.25.6
+  - mumps-mpi=5.8.2
+  - scalapack=2.2.0
+  - slepc=3.25.2=real_*
+  - mpich=5.0.1
+  - mpi4py=4.1.2
+  - hdf5=1.14.6=mpi_mpich_*
+  - h5py=3.16.0
+  - gmsh=4.15.2
+  - python-gmsh=4.15.2
+  - libblas=*=*openblas
+  - libopenblas=0.3.34
+  - gcc=16.2.0
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pyyaml=6.0.5
+  - matplotlib-base=3.10.9
+  - pytest=9.2.0

@@ -1,0 +1,13 @@
+# Isotropic brittle tube (Section 6.3)
+problem: pressure
+thickness: 1.0
+angle_degrees: 0
+radius: 50
+lengths: [0.27, 0.27, 0.27]
+ply_constants: {E1: 70000.0, E2: 70000.0, G12: 26923.076923076922, nu12: 0.3, nu23: 0.3, XT: 1310.0, YT: 131.0, SL: 1310.0, ST: 1310.0, Gf: 16.0, Gn: 0.16, Gs: 42.0}
+inexact_newton: true
+growth_extrapolation: plain
+regrow_steps: true
+first_increment_factor: 16
+end_tip_growth: 4.0
+save_failed_states: true

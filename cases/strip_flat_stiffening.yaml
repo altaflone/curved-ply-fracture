@@ -1,0 +1,12 @@
+# Flat strip with the stiffening fibre law (Section 8.5)
+problem: strip
+angle_degrees: 0
+fibre_law: stiffening
+length: 20.0
+width: 0.5
+thickness: 1.0
+degree: 2
+write_every: 10
+calibration_factor: 0.01
+split_thickness_integrals: true
+fixed_increment_after_peak: true

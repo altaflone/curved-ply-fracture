@@ -1,0 +1,6 @@
+# Bar, IM7/8552, opening, 40 elements per length (Section 6.2)
+problem: bar
+material: IM7/8552
+mechanism: n
+length_scale: 0.27
+elements_per_length: 40

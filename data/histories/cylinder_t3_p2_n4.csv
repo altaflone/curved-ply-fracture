@@ -1,0 +1,2 @@
+number,load,increment,next_increment,alternations,newton_iterations,damage_iterations,displacement,elastic_energy
+1,0.25,0.25,0.25,1,1,0,2.418334802836729e-06,3.0229183532197043e-07

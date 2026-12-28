@@ -1,0 +1,9 @@
+# Flat strip for the opening field, 4 times smaller elements in the cohesive zone (Section 6.2)
+problem: strip
+angle_degrees: 90
+length: 20.0
+width: 0.5
+thickness: 1.0
+degree: 2
+write_every: 10
+band_refinement: 4

@@ -1,0 +1,11 @@
+# Panel with a radius of 50 mm, circumferential tension, 9 points per segment (Section 8.3)
+problem: curvature
+configuration: circumferential
+thickness: 1.0
+angle_degrees: 45
+radius: 50
+stations: 9
+tab_width: 3.0
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true

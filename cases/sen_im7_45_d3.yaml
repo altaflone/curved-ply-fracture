@@ -1,0 +1,13 @@
+# IM7/8552 ply with an edge notch, fibres at 45 degrees, elements of l/3 (Section 6.4)
+problem: tension
+material: IM7/8552
+notch: SEN
+angle_degrees: 45
+width: 48.0
+length: 150.0
+notch_length: 9.6
+thickness: 1.0
+elements_per_length: 3
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true

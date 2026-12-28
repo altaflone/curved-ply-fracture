@@ -1,0 +1,15 @@
+# HTA/6376 ply with an edge notch, fibres at 60 degrees (Section 7)
+problem: tension
+material: HTA/6376
+notch: SEN
+angle_degrees: 60
+width: 48.0
+length: 150.0
+notch_length: 9.6
+thickness: 1.0
+band_scales: {matrix: 2, fibre: 2}
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true
+crack_advance: 3.0
+save_failed_states: true

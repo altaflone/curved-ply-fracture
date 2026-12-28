@@ -1,0 +1,7 @@
+# Bar, IM7/8552, fibre rupture, 80 elements per length (Section 6.2)
+problem: bar
+material: IM7/8552
+mechanism: f
+length_scale: 1.09
+elements_per_length: 80
+shifted_hessian: true

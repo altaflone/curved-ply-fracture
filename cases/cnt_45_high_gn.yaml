@@ -1,0 +1,17 @@
+# HTA/6376 ply with a central notch, fibres at 45 degrees, upper value of G_n (Section 7)
+problem: tension
+material: HTA/6376
+notch: CNT
+angle_degrees: 45
+width: 48.0
+length: 150.0
+notch_length: 9.6
+thickness: 1.0
+ply_constants: {Gn: 0.7879}
+lengths: [1.02, 0.21, 0.21]
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true
+crack_advance: 3.0
+end_load_drop: 0.05
+save_failed_states: true

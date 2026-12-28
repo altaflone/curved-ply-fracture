@@ -1,0 +1,6 @@
+# Bar, IM7/8552, transverse sliding, 40 elements per length (Section 6.2)
+problem: bar
+material: IM7/8552
+mechanism: T
+length_scale: 0.18
+elements_per_length: 40

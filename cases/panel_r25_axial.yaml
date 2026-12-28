@@ -1,0 +1,9 @@
+# Panel with a radius of 25 mm, axial tension (Section 8.3)
+problem: curvature
+configuration: axial
+thickness: 1.0
+angle_degrees: 45
+radius: 25
+inexact_newton: true
+growth_extrapolation: plain
+regrow_steps: true

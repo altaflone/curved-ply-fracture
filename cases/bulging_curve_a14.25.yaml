@@ -1,0 +1,11 @@
+# Elastic tube with a through-crack, radius 50 mm, half crack length 14.25 mm (Section 6.3)
+problem: tube
+radius: 50
+crack_length: 14.25
+half_length: 100.0
+thickness: 1.0
+E: 70000.0
+nu: 0.3
+hoop_stress: 1.0
+shifter: true
+degree: 3

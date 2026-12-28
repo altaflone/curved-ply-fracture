@@ -1,0 +1,10 @@
+# Panel with a radius of 100 mm, circumferential tension (Section 8.3)
+problem: curvature
+configuration: circumferential
+thickness: 1.0
+angle_degrees: 45
+radius: 100
+tab_width: 3.0
+inexact_newton: true
+growth_extrapolation: plain
+regrow_steps: true

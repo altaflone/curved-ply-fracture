@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+type: software
+title: Phase-field fracture of curved unidirectional composite shells
+license: BSD-3-Clause
+authors: &authors
+  - {family-names: Lone, given-names: Altaf Ahmad}
+  - {family-names: Durai Prabhakaran, given-names: R. T.}
+  - {family-names: Rabczuk, given-names: Timon}
+  - {family-names: Zhuang, given-names: Xiaoying}
+preferred-citation:
+  type: article
+  title: Mechanism-resolved cohesive phase-field fracture of curved unidirectional composite shells
+  authors: *authors
+  journal: submitted
+  year: 2026

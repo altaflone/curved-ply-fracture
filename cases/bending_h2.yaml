@@ -1,0 +1,7 @@
+# Bending of a notched ply of 2 mm (Section 8.2)
+problem: bending
+thickness: 2.0
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true
+split_thickness_integrals: true

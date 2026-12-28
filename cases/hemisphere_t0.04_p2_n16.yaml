@@ -1,0 +1,13 @@
+# Pinched hemisphere, elements of degree 2, 16 by 16 divisions (Section 6.1)
+problem: benchmark
+benchmark: pinched_hemisphere
+chart: sphere
+radius: 10
+bounds: [[3.141592653589793, 15.707963267948966], [0, 15.707963267948966]]
+E: 68250000.0
+nu: 0.3
+thickness: 0.04
+degree: 2
+divisions: [16, 16]
+load: 1.0
+write_every: 1

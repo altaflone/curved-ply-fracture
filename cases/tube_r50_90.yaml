@@ -1,0 +1,8 @@
+# Tube under internal pressure, fibres at 90 degrees to the axis (Section 8.4)
+problem: pressure
+thickness: 1.0
+angle_degrees: 90
+radius: 50
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true

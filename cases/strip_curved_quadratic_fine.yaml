@@ -1,0 +1,15 @@
+# Curved strip with the quadratic fibre law (Section 8.5)
+problem: strip
+angle_degrees: 0
+curved: true
+fibre_law: quadratic
+length: 20.0
+width: 0.5
+thickness: 1.0
+degree: 2
+write_every: 10
+calibration_factor: 0.01
+split_thickness_integrals: true
+fixed_increment_after_peak: true
+band_refinement: 2
+base_increment: 0.0002231933314469532

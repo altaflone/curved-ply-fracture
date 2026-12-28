@@ -1,0 +1,13 @@
+# IM7/8552 ply with an edge notch, fibres at 0 degrees, shorter regularisation lengths (Section 6.4)
+problem: tension
+material: IM7/8552
+notch: SEN
+angle_degrees: 0
+width: 48.0
+length: 150.0
+notch_length: 9.6
+thickness: 1.0
+lengths: [0.8175, 0.2025, 0.135]
+inexact_newton: true
+growth_extrapolation: guarded
+regrow_steps: true
