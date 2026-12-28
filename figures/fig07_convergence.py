@@ -30,7 +30,7 @@ for th, c in ((0, INK), (45, "#6A3D9A")):
     a, b = D[mesh(th, 4)], D[f"sen_im7_{th}_lengths0.75"]; n = len(a)-1 if th == 45 else len(a)
     ax.plot(a[:n, 0], a[:n, 1], c=c, lw=1.1); ax.plot(b[:, 0], b[:, 1], c=c, lw=1.1, ls="--"); rows.append((th, P[mesh(th, 4)], P[f"sen_im7_{th}_lengths0.75"], at(mesh(th, 4), .1), at(f"sen_im7_{th}_lengths0.75", .1)))
 ax.text(.062, 590, "45°", color="#6A3D9A", fontsize=9); ax.text(.050, 215, "0°", color=INK, fontsize=9); ax.set(xlim=(0, .136), ylim=(0, None)); ax.set_xlabel("opening of the notch (mm)", labelpad=1); ax.set_ylabel("load (N)", labelpad=1)
-ax.legend([Line2D([], [], c=GREY, lw=1.1), Line2D([], [], c=GREY, lw=1.1, ls="--")], ["lengths of Table 2", "all lengths × 0.75"], fontsize=8, loc="upper right", borderpad=0, handlelength=2)
+ax.legend([Line2D([], [], c=GREY, lw=1.1), Line2D([], [], c=GREY, lw=1.1, ls="--")], ["lengths of Table 3", "all lengths × 0.75"], fontsize=8, loc="upper right", borderpad=0, handlelength=2)
 for th in (0, 45): print(th, "P1", [round(P[mesh(th, d)], 1) for d in x], "growth", [round(at(mesh(th, d), .1), 1) for d in x])
 print(rows, P["sen_im7_90_fibre_length0.75"], P["sen_im7_90"])
 r = lambda o: (np.interp(o, *D["sen_im7_90_fibre_length0.75"].T), np.interp(o, *D["sen_im7_90"].T)); print("90 at .139", r(.139))
